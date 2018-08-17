@@ -19,7 +19,4 @@ The main game screen has a grid in which there is a standard gameplay for placin
 The user can pause the game by pressing 'p' key. The user can access the game options, return to the main menu, and exit function from the pause screen.
 
 ## High Score screen
-The High Score screen displays a list of users and scores. This screen shows up after a game ends.
-
-4. User Interface
-For any of the screens, you have noted, describe the details. Be particular for the in-game interaction the player does.
+The High Score screen displays a list of users and scores. This screen shows up after every game ends.
