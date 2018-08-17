@@ -1,6 +1,6 @@
-4. User Interface
+# 4. User Interface
 
-# Best way to describe a User Interface is to know how to use it to play the game, below are the steps of playing the game:
+## Best way to describe a User Interface is to know how to use it to play the game, below are the steps of playing the game:
 
 ## The first step
 * When the matching of you and your opponent is done you opponent's map would be activated for you to click it.
