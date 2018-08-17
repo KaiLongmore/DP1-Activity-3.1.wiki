@@ -16,10 +16,10 @@
 The main game screen has a grid in which there is a standard gameplay for placing the ships and firing on ships.
 
 ## Pause screen
-The game can be paused with the 'p' key, due to pause starting with a 'p'. The pause screen can be used to access the game options, return to the main menu, and exit function.
+The user can pause the game by pressing 'p' key. The user can access the game options, return to the main menu, and exit function from the pause screen.
 
 ## High Score screen
-The High Score screen displays a list of users and scores (a tally of wins). The screen is showed after the completion of a game or can be accessed through the main menu.
+The High Score screen displays a list of users and scores. This screen shows up after a game ends.
 
 4. User Interface
-For any of the screens, you have noted, describe the details. Be particular for the in-game interaction the player does. 
+For any of the screens, you have noted, describe the details. Be particular for the in-game interaction the player does.
