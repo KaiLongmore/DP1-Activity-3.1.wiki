@@ -1,20 +1,17 @@
 4. User Interface
 
-![Grid Diagram](https://goo.gl/5nJc1R)
-Reference(image) : ,17 August 2018, [Image Reference](https://goo.gl/5nJc1R)
-
-# Below are the steps of playing the game:
+# Best way to describe a User Interface is to know how to use it to play the game, below are the steps of playing the game:
 
 ## The first step
 * When the matching of you and your opponent is done you opponent's map would be activated for you to click it.
-* When your turn press any square in opponents map to destory his ship.
+* When your turn press any square in opponents map to destroy his ship.
 * if the square is empty a blue dot will pop up if there is an opponent ship in the square a red cross would appear.
 
 ## Win and Lose
-* When one of the player had destroyed other player's all the ships. That player would win this game and the game would stop.
+* When one of the players had destroyed another player's all the ships. That player would win this game and the game would stop.
 
 ## Play with Friend
-* There is an option for you to play the game with your friend, to do this press the friend button on right side instead of random button.
+* There is an option for you to play the game with your friend, to do this press the friend button on the right side instead of the random button.
 * Then you will get a link, give it to your friend when he opens it you both can play in the same game against each other. 
 
 ## Language setting
